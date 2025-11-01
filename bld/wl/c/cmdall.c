@@ -49,6 +49,7 @@
 #include "cmdelf.h"
 #include "cmdzdos.h"
 #include "cmdraw.h"
+#include "cmdcmd.h"
 #include "cmdline.h"
 #include "symtrace.h"
 #include "objio.h"
@@ -2072,6 +2073,11 @@ static parse_entry  Models[] = {
 #ifdef _RAW
     "Raw",          ProcRawFormat,      MK_RAW, 0,
 #endif
+//#ifdef _CPM86
+    "CPM",          ProcCpm86Format,    MK_CMD, 0,
+    "CPM86",        ProcCpm86Format,    MK_CMD, 0,
+    "FLEXOS",       ProcFlexOSFormat,   MK_CMD | MK_COFF, 0,
+//#endif
     NULL
 };
 

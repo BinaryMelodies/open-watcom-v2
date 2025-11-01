@@ -227,6 +227,16 @@ struct fmt_rdos_data {
     boolbit                 mboot   : 1;
 };
 
+// linker specific CMD data
+
+struct fmt_cmd_data {
+    unsigned                model;
+    unsigned                flags;
+    unsigned                mpm_flags;
+    boolbit                 shared : 1;
+    boolbit                 srl : 1;
+};
+
 #define NO_BASE_SPEC    ((offset)-1L)
 
 struct fmt_data {
@@ -241,6 +251,7 @@ struct fmt_data {
         struct  fmt_qnx_data    qnx;
         struct  fmt_elf_data    elf;
         struct  fmt_rdos_data   rdos;
+        struct  fmt_cmd_data    cmd;
     }               u;
     seg_leader      *dgroupsplitseg;
     offset          bsspad;
