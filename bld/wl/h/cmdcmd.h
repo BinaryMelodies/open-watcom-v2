@@ -30,8 +30,10 @@
 ****************************************************************************/
 
 
-//#ifdef _OS2
+//#ifdef _CPM86
 
+extern void     SetCPM86Fmt( void );
+extern void     FreeCPM86Fmt( void );
 extern bool 	ProcCpm86Format( void );
 extern bool 	ProcFlexOSFormat( void );
 

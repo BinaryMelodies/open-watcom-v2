@@ -46,6 +46,34 @@
 
 //#ifdef _CPM86
 
+void SetCPM86Fmt( void )
+/***********************
+ * set up the structures needed to be able to process something in CP/M-86 mode.
+ */
+{
+    if( LinkState & LS_FMT_INITIALIZED )
+        return;
+    LinkState |= LS_FMT_INITIALIZED;
+    FmtData.def_ext = E_CMD;
+    FmtData.u.cmd.model = CMD_SMALL;
+    FmtData.u.cmd.flags = 0;
+    FmtData.u.cmd.mpm_flags = 0;
+    FmtData.u.cmd.shared = false;
+    FmtData.u.cmd.srl = false;
+    FmtData.u.cmd.flexos = false;
+    FmtData.description = NULL;
+//    ChkBase( _64K );
+}
+
+void FreeCPM86Fmt( void )
+/***********************/
+{
+    _LnkFree( FmtData.description );
+//    FreeImpNameTab();
+//    FreeExportList();
+//    FreeSegFlags( (xxx_seg_flags *)FmtData.u.os2fam.seg_flags );
+}
+
 static bool ProcTiny( void )
 /**************************/
 {
@@ -203,6 +231,7 @@ static bool Proc186( void )
 /*************************/
 {
     FmtData.def_ext = E_186;
+    FmtData.u.cmd.flexos = true;
     return( true );
 }
 
@@ -210,6 +239,7 @@ static bool Proc286( void )
 /*************************/
 {
     FmtData.def_ext = E_286;
+    FmtData.u.cmd.flexos = true;
     while( ProcOne( FlexOS286Options, SEP_NO ) ) {
     }
     return( true );
