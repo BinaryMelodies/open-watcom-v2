@@ -59,6 +59,7 @@
 #include "loadzdos.h"
 #include "loadrdv.h"
 #include "loadraw.h"
+#include "loadcpm.h"
 #include "loadfile.h"
 #include "objstrip.h"
 #include "impexp.h"
@@ -336,6 +337,12 @@ static void finiLoad( void )
 #ifdef _RDOS
     if( FmtData.type & MK_RDOS ) {
         FiniRdosLoadFile();
+        return;
+    }
+#endif
+#ifdef _CPM
+    if( FmtData.type & MK_CPM_16 ) {
+        FiniCPM86LoadFile();
         return;
     }
 #endif

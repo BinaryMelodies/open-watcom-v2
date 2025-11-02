@@ -70,6 +70,7 @@ common_objs = &
     $(_subdir_)loadraw.obj &
     $(_subdir_)loadzdos.obj &
     $(_subdir_)loadrdv.obj &
+    $(_subdir_)loadcpm.obj &
     $(_subdir_)lsymtab.obj &
     $(_subdir_)mapio.obj &
     $(_subdir_)mixcache.obj &

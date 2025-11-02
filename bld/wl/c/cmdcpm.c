@@ -304,7 +304,7 @@ static bool ProcF4( void )
     return( true );
 }
 
-static parse_entry  CPMFormats[] = {
+static parse_entry  CPMModels[] = {
     "8080",         ProcTiny,           MK_CPM,                 0,
     "8086",         ProcSmall,          MK_CPM_16,              0,
     "Tiny",         ProcTiny,           MK_CPM_16,              0,
@@ -340,7 +340,7 @@ static parse_entry  CPMOptions[] = {
 bool ProcCPMFormat( void )
 /**************************/
 {
-    ProcOne( CPMFormats, SEP_NO );
+    ProcOne( CPMModels, SEP_NO );
     while( ProcOne( CPMOptions, SEP_NO ) ) {
     }
     return( true );
@@ -361,6 +361,13 @@ static bool ProcFastLoad( void )
     FmtData.u.cpm.fastload = true;
     return( true );
 }
+
+static parse_entry  FlexOSModels[] = {
+    "Tiny",         ProcTiny,           MK_CPM_16,              0,
+    "Small",        ProcSmall,          MK_CPM_16,              0,
+    "Compact",      ProcCompact,        MK_CPM_16,              0,
+    NULL,
+};
 
 static parse_entry  FlexOS286Options[] = {
     "SRL",          ProcSRL,            MK_CPM_16,              0,
@@ -405,6 +412,7 @@ bool ProcFlexOSFormat( void )
 /***************************/
 {
     FmtData.def_ext = E_286;
+    ProcOne( FlexOSModels, SEP_NO );
     ProcOne( FlexOSFormats, SEP_NO );
     return( true );
 }

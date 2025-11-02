@@ -50,6 +50,8 @@
 #define CPM_FLAG_8087OPT 0x40
 #define CPM_FLAG_REL     0x80
 
+extern void		FiniCPM86LoadFile( void );
+
 #endif
 
 #endif
