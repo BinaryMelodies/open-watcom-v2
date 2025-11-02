@@ -41,3 +41,4 @@
 #define _ZDOS           7
 #define _RAW            8
 #define _RDOS           9
+#define _CPM            10

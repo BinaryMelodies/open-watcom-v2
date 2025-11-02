@@ -44,7 +44,7 @@
 #include "objpass1.h"
 #include "cmdall.h"
 
-//#ifdef _CPM86
+#ifdef _CPM
 
 void SetCPM86Fmt( void )
 /***********************
@@ -278,4 +278,4 @@ bool ProcFlexOSFormat( void )
     return( true );
 }
 
-//#endif
+#endif

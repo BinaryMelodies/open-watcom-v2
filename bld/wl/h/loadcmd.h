@@ -34,7 +34,7 @@
 #ifndef _LOADCMD_H_
 #define _LOADCMD_H_
 
-//#if _CPM86
+#if _CPM
 
 // linker specific CP/M-86 load file stuff.
 
@@ -50,6 +50,6 @@
 #define CMD_FLAG_8087OPT 0x40
 #define CMD_FLAG_REL     0x80
 
-//#endif
+#endif
 
 #endif
