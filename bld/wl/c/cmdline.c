@@ -123,6 +123,9 @@ static const select_format PossibleFmt[] = {
     MK_ZDOS,        "LIBZDOS",      SetZdosFmt,     FreeZdosFmt,
 #endif
 #ifdef _CPM
+    MK_CPM_8,       "LIBCPM80",     SetCPM80Fmt,    FreeCPM80Fmt,
+    MK_CPM_PLUS,    "LIBCPM80",     SetCPMPlusFmt,  FreeCPMPlusFmt,
+    MK_PRL,         "LIBCPM80",     SetPRLFmt,      FreePRLFmt,
     MK_CPM_16,      "LIBCPM86",     SetCPM86Fmt,    FreeCPM86Fmt,
 #endif
     0,              NULL,           NULL,           NULL

@@ -57,4 +57,7 @@ pick_format( 0x00080000, MK_RAW,           19, "RAW Binary Image",     "Raw" ) \
 pick_format( 0x00100000, MK_RDOS_32,       20, "RDOS",                 "RDOS" ) \
 pick_format( 0x00200000, MK_RDOS_16,       21, "RDOS 16-bit",          "RDOS 16-bit" ) \
 pick_format( 0x00400000, MK_CPM_16,        22, "CP/M-86",              "CP/M-86" ) \
-pick_format( 0x00800000, MK_COFF,          23, "FlexOS 386 COFF",      "FlexOS 386 COFF" )
+pick_format( 0x00800000, MK_CPM_8,         23, "CP/M-80",              "CP/M-80" ) \
+pick_format( 0x01000000, MK_CPM_PLUS,      24, "CP/M-80 Plus",         "CP/M-80 Plus" ) \
+pick_format( 0x02000000, MK_PRL,           25, "MP/M-80 page relocatable","MP/M-80" ) \
+pick_format( 0x04000000, MK_COFF,          26, "FlexOS 386 COFF",      "FlexOS 386 COFF" )

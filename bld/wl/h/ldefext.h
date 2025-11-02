@@ -73,7 +73,12 @@ pick( E_HWD,      "hwd" )   /* ZDOS hardware driver */
 pick( E_FSD,      "fsd" )   /* ZDOS file system driver */
 pick( E_RDV,      "rdv" )   /* RDOS device driver */
 pick( E_EFI,      "efi" )   /* EFI */
+pick( E_PRL,      "prl" )
+pick( E_SPR,      "spr" )
+pick( E_RSP,      "rsp" )
+pick( E_BRS,      "brs" )
 pick( E_CMD,      "cmd" )
+pick( E_RSM,      "rsm" )
 pick( E_RSX,      "rsx" )
 pick( E_186,      "186" )
 pick( E_286,      "286" )

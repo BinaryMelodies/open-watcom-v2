@@ -32,11 +32,15 @@
 
 #ifdef _CPM
 
+extern void     SetCPM80Fmt( void );
+extern void     SetCPMPlusFmt( void );
+extern void     SetPRLFmt( void );
 extern void     SetCPM86Fmt( void );
+extern void     FreeCPM80Fmt( void );
+extern void     FreeCPMPlusFmt( void );
+extern void     FreePRLFmt( void );
 extern void     FreeCPM86Fmt( void );
 extern bool 	ProcCPMFormat( void );
-extern bool 	ProcCPM80Format( void );
-extern bool 	ProcCPM86Format( void );
 extern bool 	ProcFlexOSFormat( void );
 
 #endif

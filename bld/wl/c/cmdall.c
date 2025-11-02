@@ -2074,9 +2074,9 @@ static parse_entry  Models[] = {
     "Raw",          ProcRawFormat,      MK_RAW, 0,
 #endif
 #ifdef _CPM
-    "CPM",          ProcCPMFormat,      MK_COM | MK_CPM_16, 0,
-    "CPM80",        ProcCPM80Format,    MK_COM, 0,
-    "CPM86",        ProcCPM86Format,    MK_CPM_16, 0,
+    "CPM",          ProcCPMFormat,      MK_CPM, 0,
+    "CPM80",        ProcCPMFormat,      MK_CPM80, 0,
+    "CPM86",        ProcCPMFormat,      MK_CPM_16, 0,
     "FLEXOS",       ProcFlexOSFormat,   MK_CPM_16 | MK_COFF, 0,
 #endif
     NULL
