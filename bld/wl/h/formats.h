@@ -50,7 +50,7 @@ typedef enum {          // there is a corresp. table in MSG.C
 #define MK_RDOS         (MK_RDOS_16 | MK_RDOS_32)
 #define MK_64BIT        (MK_PE | MK_ELF)
 #define MK_32BIT        (MK_PHAR_LAP | MK_NOVELL | MK_QNX | MK_OS2_FLAT | MK_PE | MK_ELF | MK_WIN_VXD | MK_ZDOS | MK_RAW | MK_RDOS_32 | MK_COFF)
-#define MK_16BIT        (MK_DOS | MK_OS2_NE | MK_WIN_NE | MK_DOS16M | MK_RDOS_16 | MK_CMD)
+#define MK_16BIT        (MK_DOS | MK_OS2_NE | MK_WIN_NE | MK_DOS16M | MK_RDOS_16 | MK_CPM_16)
 /* MK_OS2_LE, MK_OS2_LX, MK_WIN_VXD and MK_PE are not treated as FLAT internally */
 #define MK_FLAT_OFFS    (MK_PHAR_SIMPLE | MK_PHAR_FLAT | MK_PHAR_REX | MK_ZDOS | MK_RAW)
 #define MK_ALLOW_64     (MK_64BIT)
@@ -227,9 +227,9 @@ struct fmt_rdos_data {
     boolbit                 mboot   : 1;
 };
 
-// linker specific CMD data
+// linker specific CP/M data
 
-struct fmt_cmd_data {
+struct fmt_cpm_data {
     unsigned                model;
     unsigned                flags;
     unsigned                mpm_flags;
@@ -253,7 +253,7 @@ struct fmt_data {
         struct  fmt_qnx_data    qnx;
         struct  fmt_elf_data    elf;
         struct  fmt_rdos_data   rdos;
-        struct  fmt_cmd_data    cmd;
+        struct  fmt_cpm_data    cpm;
     }               u;
     seg_leader      *dgroupsplitseg;
     offset          bsspad;

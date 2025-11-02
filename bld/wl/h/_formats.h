@@ -56,5 +56,5 @@ pick_format( 0x00040000, MK_ZDOS,          18, "ZDOS",                 "ZDOS" ) 
 pick_format( 0x00080000, MK_RAW,           19, "RAW Binary Image",     "Raw" ) \
 pick_format( 0x00100000, MK_RDOS_32,       20, "RDOS",                 "RDOS" ) \
 pick_format( 0x00200000, MK_RDOS_16,       21, "RDOS 16-bit",          "RDOS 16-bit" ) \
-pick_format( 0x00400000, MK_CMD,           22, "CP/M-86",              "CP/M-86" ) \
+pick_format( 0x00400000, MK_CPM_16,        22, "CP/M-86",              "CP/M-86" ) \
 pick_format( 0x00800000, MK_COFF,          23, "FlexOS 386 COFF",      "FlexOS 386 COFF" )

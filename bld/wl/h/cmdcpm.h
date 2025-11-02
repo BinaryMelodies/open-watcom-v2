@@ -2,7 +2,7 @@
 *
 *                            Open Watcom Project
 *
-* Copyright (c) 2002-2022 The Open Watcom Contributors. All Rights Reserved.
+* Copyright (c) 2002-2020 The Open Watcom Contributors. All Rights Reserved.
 *    Portions Copyright (c) 1983-2002 Sybase, Inc. All Rights Reserved.
 *
 *  ========================================================================
@@ -25,31 +25,18 @@
 *
 *  ========================================================================
 *
-* Description:  WHEN YOU FIGURE OUT WHAT THIS FILE DOES, PLEASE
-*               DESCRIBE IT HERE!
+* Description:  CP/M-86 and FlexOS command processing function prototypes.
 *
 ****************************************************************************/
 
 
-#ifndef _LOADCMD_H_
-#define _LOADCMD_H_
+#ifdef _CPM
 
-#if _CPM
-
-// linker specific CP/M-86 load file stuff.
-
-#define CMD_8080    0x0001
-#define CMD_SMALL   0x0002
-#define CMD_COMPACT 0x0004
-
-#define CMD_FLAG_NOBANK  0x02
-#define CMD_FLAG_MPMLOCK 0x04
-#define CMD_FLAG_SUSPEND 0x08
-#define CMD_FLAG_RSX     0x10
-#define CMD_FLAG_8087    0x20
-#define CMD_FLAG_8087OPT 0x40
-#define CMD_FLAG_REL     0x80
-
-#endif
+extern void     SetCPM86Fmt( void );
+extern void     FreeCPM86Fmt( void );
+extern bool 	ProcCPMFormat( void );
+extern bool 	ProcCPM80Format( void );
+extern bool 	ProcCPM86Format( void );
+extern bool 	ProcFlexOSFormat( void );
 
 #endif

@@ -47,7 +47,7 @@
 #include "cmdzdos.h"
 #include "cmdrdv.h"
 #include "cmdraw.h"
-#include "cmdcmd.h"
+#include "cmdcpm.h"
 #include "cmdline.h"
 #include "overlays.h"
 #include "fileio.h"
@@ -123,7 +123,7 @@ static const select_format PossibleFmt[] = {
     MK_ZDOS,        "LIBZDOS",      SetZdosFmt,     FreeZdosFmt,
 #endif
 #ifdef _CPM
-    MK_CMD,         "LIBCPM86",     SetCPM86Fmt,    FreeCPM86Fmt,
+    MK_CPM_16,      "LIBCPM86",     SetCPM86Fmt,    FreeCPM86Fmt,
 #endif
     0,              NULL,           NULL,           NULL
 };
