@@ -236,6 +236,7 @@ struct fmt_cmd_data {
     boolbit                 shared : 1;
     boolbit                 srl : 1;
     boolbit                 flexos : 1;
+    boolbit                 fastload : 1;
 };
 
 #define NO_BASE_SPEC    ((offset)-1L)

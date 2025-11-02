@@ -61,6 +61,7 @@ void SetCPM86Fmt( void )
     FmtData.u.cmd.shared = false;
     FmtData.u.cmd.srl = false;
     FmtData.u.cmd.flexos = false;
+    FmtData.u.cmd.fastload = false;
     FmtData.description = NULL;
 //    ChkBase( _64K );
 }
@@ -222,8 +223,18 @@ static bool ProcSRL( void )
     return( true );
 }
 
+static bool ProcFastLoad( void )
+/******************************/
+{
+    FmtData.def_ext = E_SRL;
+    FmtData.u.cmd.fastload = true;
+    return( true );
+}
+
 static parse_entry  FlexOS286Options[] = {
     "SRL",          ProcSRL,            MK_CMD,                 0,
+    "FASTLOAD",     ProcFastLoad,       MK_CMD,                 0,
+    "POSTLINK",     ProcFastLoad,       MK_CMD,                 0,
     NULL,
 };
 
